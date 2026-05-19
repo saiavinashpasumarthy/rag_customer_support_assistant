@@ -1,0 +1,98 @@
+{
+  "TKT-4ECE5F": {
+    "ticket_id": "TKT-4ECE5F",
+    "session_id": "c816409e",
+    "created_at": "2026-05-04T18:28:35.441117",
+    "status": "resolved",
+    "priority": "high",
+    "original_query": "I want to speak to a manager, this is unacceptable!",
+    "intent": "escalate",
+    "escalation_reason": "escalate",
+    "context_provided": [
+      "ACCOUNT AND BILLING\nTo reset your password, click Forgot Password on the login page and check your email.\nYou can update your billing information under Account Settings > Payment Methods.\nTo cancel your subscription, go to Account > Subscription > Cancel Subscription.",
+      "International shipping is available to over 30 countries with delivery in 10-14 days.\nTracking numbers are emailed within 24 hours of dispatch."
+    ],
+    "human_response": "Hello! A human support specialist has been assigned to your case (Ticket #TKT-4ECE5F). We understand your concern and sincerely apologize for any inconvenience. Our specialist will reach out to you within 2 business hours via your registered email. If this is urgent, please call us at 1-800-555-0199.",
+    "resolved_at": "2026-05-04T18:28:35.645872"
+  },
+  "TKT-BA5C3E": {
+    "ticket_id": "TKT-BA5C3E",
+    "session_id": "6f87ab8a",
+    "created_at": "2026-05-04T18:28:35.657400",
+    "status": "resolved",
+    "priority": "low",
+    "original_query": "Tell me about quantum entanglement experiments.",
+    "intent": "unknown",
+    "escalation_reason": "low_confidence",
+    "context_provided": [
+      "Phone support line: 1-800-555-0199.\nCommunity forums are available at community.support.com for peer-to-peer help.",
+      "TECHNICAL SUPPORT\nOur support team is available Monday through Friday 9 AM to 6 PM EST.\nLive chat support is available 24 hours a day, 7 days a week on our website.\nEmail support typically responds within 24 hours on business days.\nPhone support line: 1-800-555-0199."
+    ],
+    "human_response": "Hi there! A human agent has reviewed your query (Ticket #TKT-BA5C3E). Unfortunately, we couldn't find the specific information you're looking for in our automated knowledge base. A specialist will contact you within 24 hours with a comprehensive answer. Thank you for your patience!",
+    "resolved_at": "2026-05-04T18:28:35.859734"
+  },
+  "TKT-8A03E8": {
+    "ticket_id": "TKT-8A03E8",
+    "session_id": "ed340758",
+    "created_at": "2026-05-04T23:29:33.756338",
+    "status": "resolved",
+    "priority": "high",
+    "original_query": "I want to speak to a manager, this is unacceptable!",
+    "intent": "escalate",
+    "escalation_reason": "escalate",
+    "context_provided": [
+      "ACCOUNT AND BILLING\nTo reset your password, click Forgot Password on the login page and check your email.\nYou can update your billing information under Account Settings > Payment Methods.\nTo cancel your subscription, go to Account > Subscription > Cancel Subscription.",
+      "International shipping is available to over 30 countries with delivery in 10-14 days.\nTracking numbers are emailed within 24 hours of dispatch."
+    ],
+    "human_response": "Hello! A human support specialist has been assigned to your case (Ticket #TKT-8A03E8). We understand your concern and sincerely apologize for any inconvenience. Our specialist will reach out to you within 2 business hours via your registered email. If this is urgent, please call us at 1-800-555-0199.",
+    "resolved_at": "2026-05-04T23:29:33.967116"
+  },
+  "TKT-45BB41": {
+    "ticket_id": "TKT-45BB41",
+    "session_id": "de766cc2",
+    "created_at": "2026-05-04T23:29:34.014578",
+    "status": "resolved",
+    "priority": "low",
+    "original_query": "Tell me about quantum entanglement experiments.",
+    "intent": "unknown",
+    "escalation_reason": "low_confidence",
+    "context_provided": [
+      "Phone support line: 1-800-555-0199.\nCommunity forums are available at community.support.com for peer-to-peer help.",
+      "TECHNICAL SUPPORT\nOur support team is available Monday through Friday 9 AM to 6 PM EST.\nLive chat support is available 24 hours a day, 7 days a week on our website.\nEmail support typically responds within 24 hours on business days.\nPhone support line: 1-800-555-0199."
+    ],
+    "human_response": "Hi there! A human agent has reviewed your query (Ticket #TKT-45BB41). Unfortunately, we couldn't find the specific information you're looking for in our automated knowledge base. A specialist will contact you within 24 hours with a comprehensive answer. Thank you for your patience!",
+    "resolved_at": "2026-05-04T23:29:34.231084"
+  },
+  "TKT-E82584": {
+    "ticket_id": "TKT-E82584",
+    "session_id": "167454fa",
+    "created_at": "2026-05-04T23:41:13.523820",
+    "status": "resolved",
+    "priority": "high",
+    "original_query": "I want to speak to a manager, this is unacceptable!",
+    "intent": "escalate",
+    "escalation_reason": "escalate",
+    "context_provided": [
+      "ACCOUNT AND BILLING\nTo reset your password, click Forgot Password on the login page and check your email.\nYou can update your billing information under Account Settings > Payment Methods.\nTo cancel your subscription, go to Account > Subscription > Cancel Subscription.",
+      "International shipping is available to over 30 countries with delivery in 10-14 days.\nTracking numbers are emailed within 24 hours of dispatch."
+    ],
+    "human_response": "Hello! A human support specialist has been assigned to your case (Ticket #TKT-E82584). We understand your concern and sincerely apologize for any inconvenience. Our specialist will reach out to you within 2 business hours via your registered email. If this is urgent, please call us at 1-800-555-0199.",
+    "resolved_at": "2026-05-04T23:41:13.728659"
+  },
+  "TKT-2EB786": {
+    "ticket_id": "TKT-2EB786",
+    "session_id": "ca4da7c4",
+    "created_at": "2026-05-04T23:41:13.765583",
+    "status": "resolved",
+    "priority": "low",
+    "original_query": "Tell me about quantum entanglement experiments.",
+    "intent": "unknown",
+    "escalation_reason": "low_confidence",
+    "context_provided": [
+      "Phone support line: 1-800-555-0199.\nCommunity forums are available at community.support.com for peer-to-peer help.",
+      "TECHNICAL SUPPORT\nOur support team is available Monday through Friday 9 AM to 6 PM EST.\nLive chat support is available 24 hours a day, 7 days a week on our website.\nEmail support typically responds within 24 hours on business days.\nPhone support line: 1-800-555-0199."
+    ],
+    "human_response": "Hi there! A human agent has reviewed your query (Ticket #TKT-2EB786). Unfortunately, we couldn't find the specific information you're looking for in our automated knowledge base. A specialist will contact you within 24 hours with a comprehensive answer. Thank you for your patience!",
+    "resolved_at": "2026-05-04T23:41:13.980077"
+  }
+}
